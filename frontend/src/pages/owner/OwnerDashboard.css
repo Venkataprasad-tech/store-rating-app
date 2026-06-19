@@ -1,0 +1,111 @@
+.owner-dashboard-page {
+  padding: 36px 20px 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+  animation: fadeInUp 0.45s ease;
+}
+
+.owner-dashboard-page h2 {
+  font-size: 23px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 26px;
+  position: relative;
+  padding-left: 16px;
+}
+
+.owner-dashboard-page h2::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 3px;
+  bottom: 3px;
+  width: 5px;
+  border-radius: 4px;
+  background: var(--brand-grad);
+}
+
+.owner-store-info {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  position: relative;
+  overflow: hidden;
+}
+
+.owner-store-info::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: var(--brand-grad);
+}
+
+.owner-store-info h3 {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.owner-store-info p {
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.avg-rating-box {
+  text-align: center;
+}
+
+.avg-rating-box .rating-number {
+  font-size: 44px;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--gold), var(--brand-1));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1;
+}
+
+.avg-rating-box .rating-label {
+  font-size: 12px;
+  color: var(--text-faint);
+  margin-top: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.avg-rating-box .rating-stars {
+  font-size: 18px;
+  color: var(--gold);
+  margin-top: 6px;
+  filter: drop-shadow(0 0 6px rgba(255, 194, 51, 0.4));
+}
+
+.ratings-section h3 {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 18px;
+}
+
+.total-ratings-text {
+  font-size: 13px;
+  color: var(--text-dim);
+  margin-bottom: 18px;
+}
+
+.total-ratings-text span {
+  font-weight: 800;
+  color: var(--teal);
+}

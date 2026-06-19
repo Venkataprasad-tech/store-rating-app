@@ -1,0 +1,106 @@
+.dashboard-page {
+  padding: 36px 20px 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+  animation: fadeInUp 0.45s ease;
+}
+
+.dashboard-page h2 {
+  font-size: 23px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 26px;
+  position: relative;
+  padding-left: 16px;
+}
+
+.dashboard-page h2::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 3px;
+  bottom: 3px;
+  width: 5px;
+  border-radius: 4px;
+  background: var(--brand-grad);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 34px;
+}
+
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px 22px;
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--brand-grad);
+}
+
+.stat-card.green::before {
+  background: linear-gradient(135deg, var(--green), var(--teal));
+}
+
+.stat-card.orange::before {
+  background: linear-gradient(135deg, var(--gold), var(--brand-1));
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.stat-card h3 {
+  font-size: 12px;
+  color: var(--text-dim);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 12px;
+}
+
+.stat-card p {
+  font-size: 38px;
+  font-weight: 800;
+  background: var(--brand-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stat-card.green p {
+  background: linear-gradient(135deg, var(--green), var(--teal));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stat-card.orange p {
+  background: linear-gradient(135deg, var(--gold), var(--brand-1));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (max-width: 700px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

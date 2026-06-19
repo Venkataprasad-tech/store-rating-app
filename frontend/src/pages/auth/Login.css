@@ -1,0 +1,118 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg);
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.login-page::before,
+.login-page::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.35;
+  z-index: 0;
+}
+
+.login-page::before {
+  width: 380px;
+  height: 380px;
+  background: var(--brand-1);
+  top: -100px;
+  left: -100px;
+}
+
+.login-page::after {
+  width: 340px;
+  height: 340px;
+  background: var(--teal);
+  bottom: -120px;
+  right: -80px;
+}
+
+.login-box {
+  position: relative;
+  z-index: 1;
+  background: rgba(22, 26, 36, 0.75);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border);
+  padding: 44px 40px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  width: 100%;
+  max-width: 420px;
+  animation: fadeInUp 0.5s ease;
+}
+
+.login-box h2 {
+  font-size: 25px;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.login-box p {
+  font-size: 13.5px;
+  color: var(--text-dim);
+  margin-bottom: 26px;
+}
+
+.login-box p a {
+  color: var(--teal);
+  font-weight: 700;
+}
+
+.login-box p a:hover {
+  text-decoration: underline;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: var(--brand-grad);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+  margin-top: 8px;
+  box-shadow: var(--shadow-glow-brand);
+  position: relative;
+  overflow: hidden;
+}
+
+.login-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+}
+
+.login-btn:hover::before {
+  left: 125%;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+.login-btn:disabled {
+  background: var(--surface-2);
+  color: var(--text-faint);
+  box-shadow: none;
+  cursor: not-allowed;
+  transform: none;
+}

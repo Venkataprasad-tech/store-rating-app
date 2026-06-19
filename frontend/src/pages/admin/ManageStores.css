@@ -1,0 +1,17 @@
+.rating-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background-color: var(--gold-soft);
+  color: var(--gold);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid rgba(255, 194, 51, 0.3);
+}
+
+.rating-badge::before {
+  content: '★';
+  font-size: 11px;
+}
